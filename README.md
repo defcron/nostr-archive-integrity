@@ -13,6 +13,11 @@ Run `python3 -m unittest -v test_archive_check` to rehearse a restore with synth
 
 The receipt covers the original export bytes. It cannot tell whether the original export captured all available relay history. Event IDs are counted and checked for form. Use the importing client to validate the signatures and the authors of the events. A receipt stored with a mutable archive can be replaced by anyone who can write to both.
 
+## Rehearse a restore
+
+The [nak guide](NAK-RESTORE.md) exports from a local Nostr relay, checks a
+copied archive, and compares event IDs after replay to a fresh relay.
+
 ## Support this work
 
 Sponsor development of client compatibility fixtures and restore documentation through [GitHub Sponsors](https://github.com/sponsors/defcron). For questions about an export format or a restore workflow, email [Jeremy Carter](mailto:jeremy@jeremycarter.ca).

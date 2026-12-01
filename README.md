@@ -17,6 +17,8 @@ The receipt covers the original export bytes. It cannot tell whether the origina
 
 The [nak guide](NAK-RESTORE.md) exports from a local Nostr relay, checks a
 copied archive, and compares event IDs after replay to a fresh relay.
+With nak v0.22.3 on `PATH`, run `python3 rehearse_nak.py` to repeat the
+loopback rehearsal and its missing-event check in one command.
 
 ## Support this work
 
